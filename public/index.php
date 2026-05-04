@@ -63,7 +63,8 @@ $totalResults = 1250;
                 <a href="#">Tools</a>
             </div>
             <div class="navbar-auth">
-                <a href="#">Login / Register</a>
+                <a href="../app/view/pages/view/pages/login_1.php">Login</a>
+                <a href="../app/view/pages/view/pages/register_1.php">Register</a>
             </div>
         </div>
 
